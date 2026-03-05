@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Ludo Room</title>
+<style>
+body{
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+button{
+padding:10px 20px;
+font-size:18px;
+margin:10px;
+}
+input{
+padding:10px;
+font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎲 Online Ludo</h1>
+
+<h3>Create Room</h3>
+<button onclick="createRoom()">Create Room</button>
+
+<h3>Join Room</h3>
+<input id="roomcode" placeholder="Enter Room Code">
+<button onclick="joinRoom()">Join</button>
+
+<script>
+function createRoom(){
+let code=Math.floor(1000+Math.random()*9000);
+alert("Room Code: "+code);
+}
+
+function joinRoom(){
+let code=document.getElementById("roomcode").value;
+if(code==""){
+alert("Enter room code");
+}else{
+alert("Joining room "+code);
+}
+}
+</script>
+
+</body>
+</html>
